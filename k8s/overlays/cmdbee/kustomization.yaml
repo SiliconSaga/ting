@@ -3,6 +3,6 @@ kind: Kustomization
 namespace: ting
 resources:
 - ../../base
-- referencegrant.yaml
-# Base already targets cmdbee hostnames + prod cert -- no patches needed.
-# The ReferenceGrant lets the kube-system Gateway serve ting-tls via SNI.
+# ting.cmdbee.org TLS is covered by the platform wildcard cert (*.cmdbee.org)
+# served by the shared Traefik Gateway — no per-host Certificate or
+# ReferenceGrant needed. See SiliconSaga/yggdrasil#65.

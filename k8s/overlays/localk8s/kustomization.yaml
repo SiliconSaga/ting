@@ -3,6 +3,9 @@ kind: Kustomization
 namespace: ting-local
 resources:
 - ../../base
+# localk8s serves ting.local with a selfsigned cert — include the base
+# Certificate explicitly (it is no longer in base) and patch it below.
+- ../../base/certificate.yaml
 images:
 - name: ghcr.io/siliconsaga/ting
   newName: ting
