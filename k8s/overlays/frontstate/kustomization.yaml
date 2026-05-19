@@ -3,6 +3,9 @@ kind: Kustomization
 namespace: ting
 resources:
 - ../../base
+# frontstate serves ting.frontstate.org — a separate domain NOT covered by the
+# platform *.cmdbee.org wildcard — so it needs its own per-host Certificate.
+- ../../base/certificate.yaml
 patches:
 - path: certificate-patch.yaml
 - path: httproute-patch.yaml

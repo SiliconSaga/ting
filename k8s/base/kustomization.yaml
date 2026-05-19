@@ -9,4 +9,7 @@ resources:
 - postgres-claim.yaml
 - valkey-claim.yaml
 - httproute.yaml
-- certificate.yaml
+# certificate.yaml is intentionally NOT in base. The cmdbee overlay relies on
+# the platform wildcard cert (*.cmdbee.org) and needs no per-host Certificate.
+# The frontstate and localk8s overlays each include base/certificate.yaml
+# explicitly and patch it for their own hostname/issuer.
