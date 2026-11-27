@@ -21,6 +21,7 @@ operators of the platform.
 | **Looking for a specific `ting` CLI command** | [cli.md](cli.md) — the full reference (codes, seed, demo, snapshot…) |
 | **Deploying to a real cluster** | [deployment.md](deployment.md) — the four tiers, Mimir claims, GHCR |
 | **Trying to understand the data shape** | [data-model.md](data-model.md) — schools, cohorts, surveys, responses, the lot |
+| **Looking for what's next / known gaps** | [roadmap.md](roadmap.md) — open surveys, vouching, board responses, iteration-2 gaps |
 | **Curious about the *why* / design tradeoffs** | [Design doc upstream in yggdrasil](https://github.com/SiliconSaga/yggdrasil/blob/main/docs/plans/2026-05-10-ting-pilot-design.md) |
 | **Curious about the implementation roadmap** | [Implementation plan upstream](https://github.com/SiliconSaga/yggdrasil/blob/main/docs/plans/2026-05-10-ting-pilot-plan.md) |
 

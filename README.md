@@ -88,6 +88,8 @@ including Mimir Crossplane claims and the `ting-secrets` Secret shape.
   GHCR
 - [`docs/data-model.md`](docs/data-model.md) — schema tour, privacy
   guarantees, aggregation semantics
+- [`docs/roadmap.md`](docs/roadmap.md) — design ideas and known gaps
+  for the next iterations
 
 Upstream in the workspace:
 
